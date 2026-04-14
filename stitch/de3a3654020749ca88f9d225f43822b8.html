@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ne Yesem? 🎲 - Gastronomik Küratör</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#525c6c",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#b02500",
+                    "tertiary-fixed-dim": "#ede3b8",
+                    "outline": "#6d7788",
+                    "surface-tint": "#994100",
+                    "on-background": "#252f3d",
+                    "surface-dim": "#c5d5f0",
+                    "on-surface": "#252f3d",
+                    "on-primary-container": "#3f1700",
+                    "surface-container-low": "#eaf1ff",
+                    "on-tertiary-fixed-variant": "#6c6542",
+                    "on-tertiary-fixed": "#4e4828",
+                    "surface-container-highest": "#cfdef7",
+                    "on-primary-fixed": "#000000",
+                    "on-secondary": "#ceffd0",
+                    "background": "#f4f6ff",
+                    "secondary-fixed": "#6bff8f",
+                    "inverse-on-surface": "#939daf",
+                    "tertiary-container": "#fcf1c5",
+                    "secondary-fixed-dim": "#5bf083",
+                    "secondary": "#006a2d",
+                    "surface-bright": "#f4f6ff",
+                    "surface-container": "#dce9ff",
+                    "surface-variant": "#cfdef7",
+                    "on-error": "#ffefec",
+                    "tertiary-fixed": "#fcf1c5",
+                    "inverse-surface": "#050f1c",
+                    "surface": "#f4f6ff",
+                    "secondary-container": "#6bff8f",
+                    "on-secondary-container": "#005f28",
+                    "on-primary-fixed-variant": "#4e1e00",
+                    "primary-fixed-dim": "#f06c0b",
+                    "primary-container": "#ff7a23",
+                    "secondary-dim": "#005d26",
+                    "on-error-container": "#520c00",
+                    "surface-container-high": "#d5e3fb",
+                    "on-secondary-fixed-variant": "#006a2d",
+                    "on-tertiary": "#fef3c7",
+                    "primary": "#994100",
+                    "primary-fixed": "#ff7a23",
+                    "error-container": "#f95630",
+                    "primary-dim": "#863800",
+                    "tertiary-dim": "#56502f",
+                    "error-dim": "#b92902",
+                    "outline-variant": "#a3aec0",
+                    "tertiary": "#635c3a",
+                    "on-tertiary-container": "#615a39",
+                    "inverse-primary": "#f77113",
+                    "on-secondary-fixed": "#004a1d",
+                    "on-primary": "#fff0e9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6ff;
+            color: #252f3d;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="bg-[#f4f6ff]/70 backdrop-blur-xl docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-[#994100] tracking-tight">
+                Ne Yesem? 🎲
+            </div>
+<nav class="hidden md:flex items-center gap-8 font-['Plus_Jakarta_Sans'] font-bold text-base">
+<a class="text-[#994100] border-b-2 border-[#994100] pb-1 hover:opacity-80 transition-opacity" href="#">Ana Sayfa</a>
+<a class="text-slate-600 hover:text-[#994100] transition-opacity" href="#">Favoriler</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#994100] hover:opacity-80 transition-opacity p-2 scale-95 active:scale-90 transition-transform" data-icon="account_circle">
+                    account_circle
+                </button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6">
+<!-- Hero Section -->
+<section class="relative pt-12 pb-20 overflow-visible">
+<div class="flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-8">
+<h1 class="text-6xl md:text-8xl font-extrabold leading-[1.1] tracking-tighter text-on-surface">
+                        Kararsız <br/> <span class="text-primary">Mısınız?</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-md font-body">
+                        Zevkinize uygun en lezzetli tarifleri sizin için küratörlüğünü yapıyoruz. Bugün ne pişireceğinizi dert etmeyin.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 rounded-xl font-headline font-extrabold text-xl shadow-[0_12px_24px_rgba(37,47,61,0.06)] hover:scale-105 active:scale-95 transition-all">
+                            Ne Yesem?
+                        </button>
+<button class="px-8 py-5 rounded-xl font-headline font-bold text-primary border-2 border-outline-variant/20 hover:bg-surface-container-low transition-all">
+                            Tarif Ara
+                        </button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="relative w-full aspect-square max-w-lg mx-auto">
+<div class="absolute -inset-4 bg-primary-container/20 rounded-full blur-3xl"></div>
+<img alt="Delicious Salad" class="relative z-10 w-full h-full object-cover rounded-lg shadow-2xl -rotate-3 hover:rotate-0 transition-transform duration-700" data-alt="Close-up of a vibrant healthy salad bowl with avocado, greens, and seeds on a light surface with soft kitchen lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF8LQKjvWnP-6BhA9S4GCKtgH1HFX0Iu7qU9CupUAX5tqSIMU3mPagER8T6QPLSPJUGGgZioP-o96-A6BtbJv6GK_YpFyxpFiDtEZyV4QzAMYQ9ukk3laOTCxFeHrLoY6MVeQeRR9JZbPjbpJIKS0dF5YRaqczy0b9kkzRR1bgYmNEOOtV-PcNJP-1ACgOB1TXPi7aEezDrav4mffLYZfl1V6Ab8zkurCnptL0XaHfn38EkP-xDc7Lj11y_vlOaWhA0Z1nCwXp8sf8"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="mb-16">
+<div class="flex flex-wrap items-center gap-4 py-4 scrollbar-hide overflow-x-auto">
+<span class="font-headline font-bold text-on-surface-variant mr-4">Kategori Seç:</span>
+<button class="px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-headline font-bold scale-105 transition-all">Tümü</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-high text-on-surface font-headline font-bold hover:scale-105 transition-all">Çorba</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-high text-on-surface font-headline font-bold hover:scale-105 transition-all">Ana Yemek</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-high text-on-surface font-headline font-bold hover:scale-105 transition-all">Tatlı</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-high text-on-surface font-headline font-bold hover:scale-105 transition-all">Kahvaltı</button>
+</div>
+</section>
+<!-- Featured Section: Günün Önerisi -->
+<section class="mb-24">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">Günün Önerisi</h2>
+<p class="text-on-surface-variant mt-2 font-body">Bugünün şanslı lezzetiyle tanışın.</p>
+</div>
+</div>
+<div class="group relative bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col md:flex-row shadow-[0_20px_50px_rgba(37,47,61,0.04)]">
+<div class="md:w-3/5 h-80 md:h-auto overflow-hidden">
+<img alt="Günün Önerisi Mantı" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Traditional Turkish Mantı dumplings topped with tomato sauce and yogurt drizzle in a rustic bowl, high contrast food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVSMuCfyt4feEQBlz_8p9RnZXrA353vf7rqsWAcPudbEK90lDzdk4FqvkUQTgFuNU4wR3bmGHDjcFtQ05yNJz9Ih6PhcAYXmk1hm_RJ1p1BZC2RWXAIoWI_JWn8RUyrQtzF5YGrDLi0r7rWkSKjLyb7RGeGylAZWCPIC_wCtdpVs1Mh13KQ_pIePhs5KZcH2essarbhtp9sjny71WqSM8tzPsEwLMZFvGqMKF7QXZ1WmuzanxMSzzyep-NAroJl-VhYToRJsyxjOPZ"/>
+</div>
+<div class="md:w-2/5 p-12 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-4 py-1.5 rounded-full text-xs font-bold font-label tracking-widest uppercase">Popüler</span>
+<button class="material-symbols-outlined text-primary text-3xl" data-icon="favorite">favorite</button>
+</div>
+<h3 class="text-5xl font-black mb-4">Mantı</h3>
+<p class="text-on-surface-variant leading-relaxed font-body">Anadolu'nun geleneksel lezzeti, sarımsaklı yoğurt ve kızgın tereyağlı sosuyla damağınızda bayram havası estirecek.</p>
+</div>
+<div class="mt-8 flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="flex flex-col">
+<span class="text-xs font-label text-outline uppercase tracking-tighter">Hazırlama</span>
+<span class="font-headline font-bold text-xl">45 dk</span>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant/20"></div>
+<div class="flex flex-col">
+<span class="text-xs font-label text-outline uppercase tracking-tighter">Zorluk</span>
+<span class="font-headline font-bold text-xl">Orta</span>
+</div>
+</div>
+<button class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-on-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">arrow_forward_ios</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Tüm Yemekler -->
+<section>
+<div class="flex justify-between items-end mb-12">
+<h2 class="text-4xl font-extrabold tracking-tight">Tüm Yemekler</h2>
+<button class="text-primary font-headline font-bold hover:underline">Hepsini Gör</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-all duration-500">
+<div class="h-64 relative overflow-hidden">
+<img alt="Mercimek Çorbası" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Steam rising from a warm bowl of yellow lentil soup with a lemon wedge and dried mint garnish, top-down culinary shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGO7vVBx7hEDKRAYrQ2zgLAQrtsKX47YklB9QHmadEoDJTGqJXcRd5dJIfuUI0CV_n5iuXkYurkPN9y4s9I7U680HqdCDcp2JBBhzsyR-SjXtoG1LzXDe2AuXTioO8Y2PvqxxNBYN6tcWsZGIdveEhjeEnbAjpNooQHuczmPwPriG4A44yMxoOHqli4sElM2uQ8ueLjNRzyih5EtzgyXrLlnsEMngIhzTybgdZ5Qzb1MsyeH6nlBCLKipt4yRfRKGIa1by_N82_o4-"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/80 backdrop-blur-md p-2 rounded-full">
+<span class="material-symbols-outlined text-on-surface-variant text-xl leading-none">favorite</span>
+</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold font-label text-secondary uppercase tracking-[0.2em] mb-2 block">Çorbalar</span>
+<h4 class="text-2xl font-bold mb-4">Mercimek Çorbası</h4>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-lg" data-icon="schedule">schedule</span>
+<span class="font-label">20 dk</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-all duration-500">
+<div class="h-64 relative overflow-hidden">
+<img alt="İzmir Köfte" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Traditional Izmir meatballs with potatoes and green peppers in a rich tomato sauce, served in a ceramic dish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC3hhgCFkn6KCyhH9oGwKCOcluTWIoYqIRDj6Cby2ogRLvWgKg2IQFtLY0jym-GEWehLpeba2QxejUTz8wM67rlfiAXR6Iel9tynFplEuNh8x2Ul8NKDx7zZvjl-EePcLIZvxK86nZt5XDUkLHFwCxS1_Cre_b8iNde65uherNYK9NGQYYu6mYI0UsWrxVQucAsrZZ_kiRtxK5D30b-9S61aD0wHZPwK2bEt1LCW9HI9TdSSSjIcnpA3gi9-0MQ8tLTfeiAmwBkl22"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/80 backdrop-blur-md p-2 rounded-full">
+<span class="material-symbols-outlined text-primary text-xl leading-none" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold font-label text-secondary uppercase tracking-[0.2em] mb-2 block">Ana Yemek</span>
+<h4 class="text-2xl font-bold mb-4">İzmir Köfte</h4>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-lg" data-icon="schedule">schedule</span>
+<span class="font-label">55 dk</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-all duration-500 lg:col-span-1">
+<div class="h-64 relative overflow-hidden">
+<img alt="Sütlaç" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Oven-baked rice pudding in a clay bowl with a charred brown top, garnished with crushed hazelnuts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcV4JRYSBIwb1VvCPBSepEIXUmpZIHo461h2bxq4TveN7WisX8fFaDHCCaFl3rhx4LEIPgd1-UoiF_QrRuIqC3uvtQ6k3euITIZhV6q_klhyOO4Hy4sgeoBBKbEW_RVB24FyKbh_42A68dKRIRh97HhOGO8ksekieeCdA_3w7-Ifio1Vqv0d_oxLS_UIDyH95UvSnUMioEU12Y7QHMPhbsTttGKSjfr1aGAfNMzlB8x5oQfQsANH9o8U-aiAXwGPQVa4wQSXlWFB0-"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/80 backdrop-blur-md p-2 rounded-full">
+<span class="material-symbols-outlined text-on-surface-variant text-xl leading-none">favorite</span>
+</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold font-label text-secondary uppercase tracking-[0.2em] mb-2 block">Tatlılar</span>
+<h4 class="text-2xl font-bold mb-4">Fırın Sütlaç</h4>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-lg" data-icon="schedule">schedule</span>
+<span class="font-label">40 dk</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden group hover:shadow-xl transition-all duration-500">
+<div class="h-64 relative overflow-hidden">
+<img alt="Menemen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Spicy Turkish menemen scrambled eggs with tomatoes and green peppers in a traditional copper pan, sizzling hot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqceZbZ3Uwxd_9gxnm2_u0szoOU25gACNiv-3K_ZoqmMxYzl_rFpD9kS8mdgHm8L8OWIVORTuZz-YuxoJeQRj8bzBne2_j6ePawTZAc_-ufRz0ugkzwRF59zhIdBDKLPfqV_NKppvWD7Rg29DcZRoPAZ0sxG8ml0xRGsJHC9K_-lhU2NIibxxkSqfKuZucAheQO-FhFQfn4YoHsps8JfaAzE-O5NbIIq7AOUpK-T_7SCkBg1m6CbWIi-vftlqO2VK2zp3h-5c0HrVI"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/80 backdrop-blur-md p-2 rounded-full">
+<span class="material-symbols-outlined text-on-surface-variant text-xl leading-none">favorite</span>
+</div>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold font-label text-secondary uppercase tracking-[0.2em] mb-2 block">Kahvaltı</span>
+<h4 class="text-2xl font-bold mb-4">Menemen</h4>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-lg" data-icon="schedule">schedule</span>
+<span class="font-label">15 dk</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="mt-32 mb-20 bg-primary-container rounded-lg p-12 md:p-20 relative overflow-hidden text-on-primary-container">
+<div class="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[200px]" data-icon="restaurant">restaurant</span>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="text-4xl md:text-6xl font-black mb-6 tracking-tight">Yeni tariflerden ilk siz haberdar olun.</h2>
+<p class="text-lg mb-10 opacity-90 font-body">Haftalık kürasyonumuzla mutfağınıza yeni heyecanlar katın. Hiçbir lezzeti kaçırmayın.</p>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-1 px-8 py-5 rounded-xl bg-surface-container-lowest border-none text-on-surface font-body focus:ring-4 focus:ring-primary/20" placeholder="E-posta adresiniz" type="email"/>
+<button class="bg-primary text-on-primary px-10 py-5 rounded-xl font-headline font-bold text-lg hover:bg-primary-dim transition-all">Abone Ol</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f4f6ff] dark:bg-slate-950 full-width py-12 mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 w-full max-w-7xl mx-auto text-center md:text-left gap-4">
+<div class="font-['Plus_Jakarta_Sans'] font-bold text-[#994100]">
+<span class="text-xl">Ne Yesem?</span>
+<p class="font-['Inter'] text-xs text-slate-500 mt-1 font-normal">Gastronomic Curator</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-[#994100] font-['Inter'] text-sm hover:underline transition-all" href="#">Hakkımızda</a>
+<a class="text-slate-500 hover:text-[#994100] font-['Inter'] text-sm hover:underline transition-all" href="#">İletişim</a>
+<a class="text-slate-500 hover:text-[#994100] font-['Inter'] text-sm hover:underline transition-all" href="#">Kullanım Koşulları</a>
+</div>
+<p class="font-['Inter'] text-sm text-slate-500">
+                © 2024 Ne Yesem? Gastronomic Curator. Afiyet Olsun!
+            </p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#525c6c",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#b02500",
+                    "tertiary-fixed-dim": "#ede3b8",
+                    "outline": "#6d7788",
+                    "surface-tint": "#994100",
+                    "on-background": "#252f3d",
+                    "surface-dim": "#c5d5f0",
+                    "on-surface": "#252f3d",
+                    "on-primary-container": "#3f1700",
+                    "surface-container-low": "#eaf1ff",
+                    "on-tertiary-fixed-variant": "#6c6542",
+                    "on-tertiary-fixed": "#4e4828",
+                    "surface-container-highest": "#cfdef7",
+                    "on-primary-fixed": "#000000",
+                    "on-secondary": "#ceffd0",
+                    "background": "#f4f6ff",
+                    "secondary-fixed": "#6bff8f",
+                    "inverse-on-surface": "#939daf",
+                    "tertiary-container": "#fcf1c5",
+                    "secondary-fixed-dim": "#5bf083",
+                    "secondary": "#006a2d",
+                    "surface-bright": "#f4f6ff",
+                    "surface-container": "#dce9ff",
+                    "surface-variant": "#cfdef7",
+                    "on-error": "#ffefec",
+                    "tertiary-fixed": "#fcf1c5",
+                    "inverse-surface": "#050f1c",
+                    "surface": "#f4f6ff",
+                    "secondary-container": "#6bff8f",
+                    "on-secondary-container": "#005f28",
+                    "on-primary-fixed-variant": "#4e1e00",
+                    "primary-fixed-dim": "#f06c0b",
+                    "primary-container": "#ff7a23",
+                    "secondary-dim": "#005d26",
+                    "on-error-container": "#520c00",
+                    "surface-container-high": "#d5e3fb",
+                    "on-secondary-fixed-variant": "#006a2d",
+                    "on-tertiary": "#fef3c7",
+                    "primary": "#994100",
+                    "primary-fixed": "#ff7a23",
+                    "error-container": "#f95630",
+                    "primary-dim": "#863800",
+                    "tertiary-dim": "#56502f",
+                    "error-dim": "#b92902",
+                    "outline-variant": "#a3aec0",
+                    "tertiary": "#635c3a",
+                    "on-tertiary-container": "#615a39",
+                    "inverse-primary": "#f77113",
+                    "on-secondary-fixed": "#004a1d",
+                    "on-primary": "#fff0e9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-gradient {
+            background: linear-gradient(135deg, #994100 0%, #ff7a23 100%);
+        }
+        .glass-panel {
+            background: rgba(244, 246, 255, 0.7);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Header (Shared Component) -->
+<header class="bg-[#f4f6ff]/70 backdrop-blur-xl fixed top-0 w-full z-40">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-[#994100] tracking-tight font-headline">Ne Yesem? 🎲</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-headline font-bold text-base text-[#994100] border-b-2 border-[#994100] pb-1 transition-opacity hover:opacity-80" href="#">Ana Sayfa</a>
+<a class="font-headline font-bold text-base text-slate-600 hover:text-[#994100] transition-opacity hover:opacity-80" href="#">Favoriler</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#994100] text-2xl transition-transform scale-95 active:scale-90" data-icon="account_circle">account_circle</button>
+</div>
+</div>
+</header>
+<!-- Main Content Background (Mocking Home Page Content) -->
+<main class="pt-24 px-6 max-w-7xl mx-auto opacity-40 select-none pointer-events-none">
+<div class="mb-12">
+<h1 class="font-headline text-5xl font-extrabold text-on-surface mb-4">Günün Menüsü</h1>
+<p class="text-on-surface-variant max-w-xl text-lg">Sizin için özenle seçilmiş, iştah kabartan günlük lezzet yolculuğunuz burada başlıyor.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden h-[400px]"></div>
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden h-[400px]"></div>
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden h-[400px]"></div>
+</div>
+</main>
+<!-- Modal Overlay -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-8 overflow-y-auto">
+<!-- Backdrop -->
+<div class="fixed inset-0 bg-on-background/30 backdrop-blur-sm"></div>
+<!-- Modal Container -->
+<div class="relative w-full max-w-5xl bg-surface-container-lowest rounded-xl overflow-hidden shadow-2xl flex flex-col md:flex-row min-h-[600px]">
+<!-- Close Button (Mobile Floating) -->
+<button class="absolute top-4 right-4 z-50 md:hidden bg-surface-container-lowest/80 backdrop-blur-md p-2 rounded-full text-on-surface shadow-lg">
+<span class="material-symbols-outlined block" data-icon="close">close</span>
+</button>
+<!-- Image Side -->
+<div class="w-full md:w-5/12 relative min-h-[300px] md:min-h-full">
+<img alt="İskender Kebap" class="absolute inset-0 w-full h-full object-cover" data-alt="Gourmet presentation of Iskender kebab with thinly sliced doner meat, rich tomato sauce, melted butter, and creamy yogurt on a ceramic plate, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo622ZFr62IDZTL2gF2adE92mgu5ffwOE9Ou5gLTeWOSFeXSALwACFArVf3fXB31Nvr8C-lJe0RcjAep1-FjmKBTH66Mitg1rcHpYkkplXEUhoL7cRXyZ84pgluQ22Df6d12H-_weaArPp3uHq8UsxybLEo0vbsiW7Rwpcqm18NQbilk9hn_K6ozFVH5HJZeY1a5u_0ukeWSIpci9pccakwZEQTAGh3ES3fMgSlIzZHjt6bPR8WTH3rXPHBl90tuPywnbmdzFIMAY-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent md:hidden"></div>
+<div class="absolute bottom-6 left-6 md:hidden">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1 rounded-full text-sm font-semibold mb-2 inline-block">Ana Yemek</span>
+<h2 class="text-white font-headline text-3xl font-black">İskender Kebap</h2>
+</div>
+</div>
+<!-- Content Side -->
+<div class="w-full md:w-7/12 p-8 md:p-12 flex flex-col bg-surface-container-lowest relative">
+<!-- Close Button (Desktop) -->
+<button class="hidden md:flex absolute top-8 right-8 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="close">close</span>
+</button>
+<!-- Header Metadata -->
+<div class="hidden md:block mb-8">
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-tertiary-fixed-dim text-on-tertiary-fixed-variant px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase">Ana Yemek</span>
+<div class="flex items-center gap-1 text-on-surface-variant text-sm font-medium">
+<span class="material-symbols-outlined text-lg leading-none" data-icon="schedule">schedule</span>
+                            35 dk
+                        </div>
+</div>
+<h2 class="font-headline text-5xl font-black text-on-surface tracking-tight">İskender Kebap</h2>
+</div>
+<!-- Description Section -->
+<div class="mb-10">
+<h3 class="text-xs font-black text-primary-dim uppercase tracking-[0.2em] mb-4">Açıklama</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                        Eşsiz Bursa lezzeti, bol tereyağlı ve soslu. İnce kıyılmış döner etinin közlenmiş pide parçalarıyla buluştuğu, üzerine gezdirilen sıcak domates sosu ve kızgın tereyağı ile taçlandırılan bir başyapıt.
+                    </p>
+</div>
+<!-- Ingredients Bento/Grid -->
+<div class="mb-10">
+<h3 class="text-xs font-black text-primary-dim uppercase tracking-[0.2em] mb-4">Malzemeler</h3>
+<div class="flex flex-wrap gap-3">
+<div class="bg-surface-container-low px-4 py-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="restaurant">restaurant</span>
+<span class="text-sm font-semibold text-on-surface">Döner eti</span>
+</div>
+<div class="bg-surface-container-low px-4 py-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="bakery_dining">bakery_dining</span>
+<span class="text-sm font-semibold text-on-surface">Pide</span>
+</div>
+<div class="bg-surface-container-low px-4 py-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="opacity">opacity</span>
+<span class="text-sm font-semibold text-on-surface">Tereyağı</span>
+</div>
+<div class="bg-surface-container-low px-4 py-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="nutrition">nutrition</span>
+<span class="text-sm font-semibold text-on-surface">Domates sosu</span>
+</div>
+<div class="bg-surface-container-low px-4 py-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="egg_alt">egg_alt</span>
+<span class="text-sm font-semibold text-on-surface">Yoğurt</span>
+</div>
+</div>
+</div>
+<!-- Spacer -->
+<div class="flex-grow"></div>
+<!-- Action Footer -->
+<div class="flex flex-col sm:flex-row gap-4 pt-8 border-t border-outline-variant/15">
+<button class="flex-1 editorial-gradient text-on-primary font-headline font-bold py-5 rounded-xl shadow-xl shadow-primary/20 transition-transform scale-95 active:scale-90 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                        Favorilere Ekle
+                    </button>
+<button class="px-8 py-5 border border-outline-variant/30 text-on-surface font-headline font-bold rounded-xl transition-transform scale-95 active:scale-90 hover:bg-surface-container-low">
+                        Kapat
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer (Shared Component) -->
+<footer class="bg-[#f4f6ff] py-12 mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 w-full max-w-7xl mx-auto text-center md:text-left gap-4">
+<div class="font-['Plus_Jakarta_Sans'] font-bold text-[#994100]">Ne Yesem?</div>
+<div class="font-['Inter'] text-sm text-slate-500">© 2024 Ne Yesem? Gastronomic Curator. Afiyet Olsun!</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-[#994100] transition-all hover:underline text-sm" href="#">Hakkımızda</a>
+<a class="text-slate-500 hover:text-[#994100] transition-all hover:underline text-sm" href="#">İletişim</a>
+<a class="text-slate-500 hover:text-[#994100] transition-all hover:underline text-sm" href="#">Kullanım Koşulları</a>
+</div>
+</div>
+</footer>
+</body></html>

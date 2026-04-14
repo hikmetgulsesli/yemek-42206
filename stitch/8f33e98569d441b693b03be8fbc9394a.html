@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Favoriler | Ne Yesem? 🎲</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#525c6c",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#b02500",
+                    "tertiary-fixed-dim": "#ede3b8",
+                    "outline": "#6d7788",
+                    "surface-tint": "#994100",
+                    "on-background": "#252f3d",
+                    "surface-dim": "#c5d5f0",
+                    "on-surface": "#252f3d",
+                    "on-primary-container": "#3f1700",
+                    "surface-container-low": "#eaf1ff",
+                    "on-tertiary-fixed-variant": "#6c6542",
+                    "on-tertiary-fixed": "#4e4828",
+                    "surface-container-highest": "#cfdef7",
+                    "on-primary-fixed": "#000000",
+                    "on-secondary": "#ceffd0",
+                    "background": "#f4f6ff",
+                    "secondary-fixed": "#6bff8f",
+                    "inverse-on-surface": "#939daf",
+                    "tertiary-container": "#fcf1c5",
+                    "secondary-fixed-dim": "#5bf083",
+                    "secondary": "#006a2d",
+                    "surface-bright": "#f4f6ff",
+                    "surface-container": "#dce9ff",
+                    "surface-variant": "#cfdef7",
+                    "on-error": "#ffefec",
+                    "tertiary-fixed": "#fcf1c5",
+                    "inverse-surface": "#050f1c",
+                    "surface": "#f4f6ff",
+                    "secondary-container": "#6bff8f",
+                    "on-secondary-container": "#005f28",
+                    "on-primary-fixed-variant": "#4e1e00",
+                    "primary-fixed-dim": "#f06c0b",
+                    "primary-container": "#ff7a23",
+                    "secondary-dim": "#005d26",
+                    "on-error-container": "#520c00",
+                    "surface-container-high": "#d5e3fb",
+                    "on-secondary-fixed-variant": "#006a2d",
+                    "on-tertiary": "#fef3c7",
+                    "primary": "#994100",
+                    "primary-fixed": "#ff7a23",
+                    "error-container": "#f95630",
+                    "primary-dim": "#863800",
+                    "tertiary-dim": "#56502f",
+                    "error-dim": "#b92902",
+                    "outline-variant": "#a3aec0",
+                    "tertiary": "#635c3a",
+                    "on-tertiary-container": "#615a39",
+                    "inverse-primary": "#f77113",
+                    "on-secondary-fixed": "#004a1d",
+                    "on-primary": "#fff0e9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .brand-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-[#f4f6ff]/70 dark:bg-slate-900/70 backdrop-blur-xl text-[#994100] dark:text-[#ff7a23] font-['Plus_Jakarta_Sans'] font-bold text-base docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-[#994100] dark:text-[#ff7a23] tracking-tight">Ne Yesem? 🎲</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#994100] hover:opacity-80 transition-opacity scale-95 active:scale-90 transition-transform" href="#">Ana Sayfa</a>
+<a class="text-[#994100] dark:text-[#ff7a23] border-b-2 border-[#994100] pb-1 hover:opacity-80 transition-opacity scale-95 active:scale-90 transition-transform" href="#">Favoriler</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="flex-grow flex items-center justify-center px-6 py-12">
+<div class="max-w-2xl w-full text-center">
+<!-- Empty State Illustration Container -->
+<div class="relative inline-block mb-12">
+<!-- Tonal Layering Background -->
+<div class="absolute inset-0 bg-tertiary-container rounded-full blur-3xl opacity-40 -z-10 transform scale-110"></div>
+<!-- Main Visual: Asymmetric Plate with Icons -->
+<div class="relative bg-surface-container-lowest p-10 rounded-xl shadow-xl shadow-on-surface/5 border border-outline-variant/15 flex items-center justify-center">
+<div class="relative">
+<!-- Plate Icon -->
+<span class="material-symbols-outlined text-[120px] text-primary/20" data-icon="restaurant">restaurant</span>
+<!-- Floating Decorative Icons -->
+<div class="absolute -top-4 -right-4 bg-primary-container p-4 rounded-full text-on-primary-container shadow-lg transform rotate-12">
+<span class="material-symbols-outlined text-4xl" data-icon="heart_broken">heart_broken</span>
+</div>
+<div class="absolute -bottom-2 -left-6 bg-secondary-container p-3 rounded-full text-on-secondary-container shadow-md transform -rotate-12">
+<span class="material-symbols-outlined text-2xl" data-icon="search">search</span>
+</div>
+<!-- Sparkles for 'Clean' look -->
+<div class="absolute top-0 -left-10 text-tertiary animate-pulse">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Area -->
+<div class="space-y-6">
+<h1 class="text-4xl md:text-5xl font-extrabold text-on-surface tracking-tight leading-tight">
+                    Henüz favori lezzetiniz yok.
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-lg mx-auto font-medium">
+                    Yeni lezzetler keşfetmek için ana sayfadaki zarı atmaya ne dersiniz?
+                </p>
+<div class="pt-8">
+<a class="inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl text-xl font-bold hover:opacity-90 transition-all transform hover:scale-105 active:scale-95 shadow-xl shadow-primary/20" href="#">
+<span class="material-symbols-outlined" data-icon="casino">casino</span>
+                        Lezzet Keşfet
+                    </a>
+</div>
+</div>
+<!-- Secondary Suggestions (Magazine Layout) -->
+<div class="mt-24 grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+<div class="bg-surface-container-low p-8 rounded-lg flex flex-col justify-between group">
+<div>
+<div class="text-primary font-bold mb-2 label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                             POPÜLER
+                        </div>
+<h3 class="text-2xl font-bold mb-4">Haftanın En Çok Beğenilenleri</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">
+                            Diğer gurmelerin bu hafta en çok hangi tabakları favorilediğine göz atın.
+                        </p>
+</div>
+<div class="flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all cursor-pointer">
+                        Göz At <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<div class="bg-tertiary-container p-8 rounded-lg flex flex-col justify-between group">
+<div>
+<div class="text-tertiary font-bold mb-2 label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="restaurant_menu">restaurant_menu</span>
+                             ÖZEL SEÇKİ
+                        </div>
+<h3 class="text-2xl font-bold mb-4">Günün Sürpriz Menüsü</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">
+                            Kararsız mısınız? Şefimizin bugünkü özel seçkisi sizi bekliyor.
+                        </p>
+</div>
+<div class="flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all cursor-pointer">
+                        Menüyü Gör <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f4f6ff] dark:bg-slate-950 full-width py-12 mt-20 no-line tonal layering bg-[#eaf1ff]">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 w-full max-w-7xl mx-auto text-center md:text-left gap-4">
+<div class="font-['Plus_Jakarta_Sans'] font-bold text-[#994100] text-xl">Ne Yesem?</div>
+<div class="font-['Inter'] text-sm text-slate-500">© 2024 Ne Yesem? Gastronomic Curator. Afiyet Olsun!</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-[#994100] hover:underline transition-all" href="#">Hakkımızda</a>
+<a class="text-slate-500 hover:text-[#994100] hover:underline transition-all" href="#">İletişim</a>
+<a class="text-slate-500 hover:text-[#994100] hover:underline transition-all" href="#">Kullanım Koşulları</a>
+</div>
+</div>
+</footer>
+<!-- Floating Quick Navigation (Mobile Only) -->
+<div class="md:hidden fixed bottom-6 left-6 right-6 z-40">
+<div class="bg-surface/80 backdrop-blur-xl border border-outline-variant/20 rounded-full py-4 px-8 flex justify-around items-center shadow-2xl">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-bold">ANA SAYFA</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="text-[10px] font-bold">FAVORİLER</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-bold">PROFİL</span>
+</a>
+</div>
+</div>
+</body></html>
